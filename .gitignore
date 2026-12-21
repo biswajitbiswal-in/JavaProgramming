@@ -1,7 +1,1 @@
-I#IN DAY1
-Basics_of_java/main.class
-Basics_of_java/adult_not.class
-
-#IN PRATICE HUB
-Pratice_hub/star.class
-Pratice_hub/sum.class
+*.class
