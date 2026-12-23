@@ -1,3 +1,5 @@
+package basics;
+
 public class Primitives {
     public static void main(String[] args){
 //        int Roll_no = 45;
