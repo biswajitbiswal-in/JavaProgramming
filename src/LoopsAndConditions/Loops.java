@@ -16,7 +16,7 @@ public class Loops {
 //            i++;
 //        }
         int i = 5;
-        
+
         do{
             System.out.println(i);
         }while(i<0);
